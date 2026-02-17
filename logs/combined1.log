@@ -1,0 +1,334 @@
+2026-02-16 12:35:38 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:35:38 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:35:41 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:35:44 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:35:44 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:35:45 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:35:45 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:35:45 [info]: GET /api/auth/me
+2026-02-16 12:35:46 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:35:46 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:35:46 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:35:51 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:35:59 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:35:59 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:06 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:07 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:08 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:08 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:09 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:11 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:36:15 [info]: GET /api/auth/me
+2026-02-16 12:36:16 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:36:16 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:20 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:20 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:22 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:22 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:22 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:24 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:36:30 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:36:30 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:32 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:32 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:33 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:33 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:36 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:36:43 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:36:43 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:46 [info]: GET /api/auth/me
+2026-02-16 12:36:47 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:47 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:49 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:36:50 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:50 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:36:51 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:36:59 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:36:59 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:00 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:37:07 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:37:07 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:08 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:09 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:09 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:10 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:10 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:14 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:37:16 [info]: GET /api/auth/me
+2026-02-16 12:37:21 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:37:21 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:22 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:22 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:22 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:22 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:22 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:27 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:37:30 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:37:30 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:34 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:34 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:34 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:34 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:38 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:37:45 [info]: GET /api/auth/me
+2026-02-16 12:37:47 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:37:47 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:49 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:49 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:49 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:37:50 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:50 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:37:53 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:38:00 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:38:00 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:02 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:02 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:03 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:03 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:03 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:06 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:38:14 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:38:14 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:15 [info]: GET /api/auth/me
+2026-02-16 12:38:16 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:17 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:18 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:18 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:18 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:22 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:38:23 [info]: 🔄 AI Worker: Found 9 chats for summary refresh
+2026-02-16 12:38:28 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:38:28 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:33 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:34 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:34 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:37 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:38:39 [info]: GET /api/messages/918726499864%40s.whatsapp.net
+2026-02-16 12:38:41 [info]: GET /api/messages/919789565515%40s.whatsapp.net
+2026-02-16 12:38:41 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:38:41 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:45 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:45 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:45 [info]: GET /api/auth/me
+2026-02-16 12:38:46 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:38:46 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:47 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:50 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:38:58 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:38:58 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:38:59 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:39:05 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:39:05 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:07 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:39:07 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:08 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:39:08 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:08 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:11 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:39:15 [info]: GET /api/auth/me
+2026-02-16 12:39:17 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:39:17 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:19 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:39:20 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:20 [info]: PUT /api/user/settings
+2026-02-16 12:39:21 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:39:21 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:21 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:39:35 [info]: GET /api/messages/919755702220%40s.whatsapp.net
+2026-02-16 12:39:45 [info]: GET /api/auth/me
+2026-02-16 12:39:55 [info]: GET /api/messages/72864237666320%40s.whatsapp.net
+2026-02-16 12:39:59 [info]: GET /api/messages/919755702220%40s.whatsapp.net
+2026-02-16 12:39:59 [warn]: ⚠️ Mongoose disconnected from MongoDB
+2026-02-16 12:40:00 [info]: 📧 [Email Cron] Starting 5-minute email check...
+2026-02-16 12:40:00 [info]: POST /api/messages/919755702220%40s.whatsapp.net/toggle-ai
+2026-02-16 12:40:02 [info]: 🔌 Mongoose connected to MongoDB
+2026-02-16 12:40:03 [info]: [Email Cron] Checking emails for 1 users
+2026-02-16 12:40:05 [error]: MongooseError: Operation `whatsappsessions.findOne()` buffering timed out after 10000ms
+    at Timeout.<anonymous> (/home/veer/Ranveer/rainCrm/server/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:187:23)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+2026-02-16 12:40:05 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:40:05 [error]: MongooseError: Operation `whatsappsessions.findOne()` buffering timed out after 10000ms
+    at Timeout.<anonymous> (/home/veer/Ranveer/rainCrm/server/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:187:23)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+2026-02-16 12:40:05 [error]: MongooseError: Operation `whatsappsessions.findOne()` buffering timed out after 10000ms
+    at Timeout.<anonymous> (/home/veer/Ranveer/rainCrm/server/node_modules/mongoose/lib/drivers/node-mongodb-native/collection.js:187:23)
+    at listOnTimeout (node:internal/timers:605:17)
+    at process.processTimers (node:internal/timers:541:7)
+2026-02-16 12:40:11 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:40:11 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:12 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:12 [info]: GET /api/messages/919755702220%40s.whatsapp.net
+2026-02-16 12:40:12 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:12 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:12 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:12 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:15 [info]: GET /api/auth/me
+2026-02-16 12:40:16 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:40:19 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:40:19 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:20 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:21 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:21 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:22 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:22 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:26 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:40:28 [info]: GET /api/emails/threads/19c650e1ae99e362
+2026-02-16 12:40:33 [info]: GET /api/emails/threads/19c650e1ae99e362
+2026-02-16 12:40:35 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:40:35 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:36 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:36 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:36 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:36 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:37 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:40 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:40:45 [info]: GET /api/auth/me
+2026-02-16 12:40:50 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:40:50 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:51 [info]: GET /api/messages/133964341739772%40s.whatsapp.net
+2026-02-16 12:40:52 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:53 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:40:55 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:56 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:40:58 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:00 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:41:06 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:41:06 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:07 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:08 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:08 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:08 [info]: GET /api/messages/919789565515%40s.whatsapp.net
+2026-02-16 12:41:08 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:09 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:09 [info]: GET /api/messages/918726499864%40s.whatsapp.net
+2026-02-16 12:41:11 [info]: GET /api/messages/919789565515%40s.whatsapp.net
+2026-02-16 12:41:12 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:41:12 [info]: GET /api/messages/918726499864%40s.whatsapp.net
+2026-02-16 12:41:14 [info]: GET /api/messages/919755702220%40s.whatsapp.net
+2026-02-16 12:41:15 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:41:15 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:15 [info]: GET /api/auth/me
+2026-02-16 12:41:16 [info]: GET /api/messages/72864237666320%40s.whatsapp.net
+2026-02-16 12:41:16 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:16 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:17 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:17 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:17 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:21 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:41:27 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:41:27 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:29 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:29 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:30 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:30 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:30 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:33 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:41:35 [info]: GET /api/messages/919789565515%40s.whatsapp.net
+2026-02-16 12:41:39 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:41:39 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:40 [info]: GET /api/messages/919789565515%40s.whatsapp.net
+2026-02-16 12:41:41 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:41 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:41 [info]: GET /api/messages/918726499864%40s.whatsapp.net
+2026-02-16 12:41:41 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:41 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:42 [info]: GET /api/messages/919755702220%40s.whatsapp.net
+2026-02-16 12:41:43 [info]: GET /api/messages/72864237666320%40s.whatsapp.net
+2026-02-16 12:41:45 [info]: GET /api/messages/919696534130%40s.whatsapp.net
+2026-02-16 12:41:45 [info]: GET /api/auth/me
+2026-02-16 12:41:46 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:41:47 [info]: GET /api/messages/919755702220%40s.whatsapp.net
+2026-02-16 12:41:47 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:49 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:41:49 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:51 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:51 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:52 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:41:52 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:52 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:41:56 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:42:15 [info]: GET /api/auth/me
+2026-02-16 12:42:16 [info]: GET /api/emails/threads
+2026-02-16 12:42:26 [info]: GET /api/emails/threads
+2026-02-16 12:42:31 [info]: GET /api/emails/threads
+2026-02-16 12:42:31 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:42:31 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:42:33 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:42:33 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:33 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:35 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:42:36 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:38 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:42:40 [info]: GET /api/emails/threads
+2026-02-16 12:42:45 [info]: GET /api/auth/me
+2026-02-16 12:42:50 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:42:50 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:56 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:42:56 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:42:57 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:57 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:42:58 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:01 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:43:04 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:43:04 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:06 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:06 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:06 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:06 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:07 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:11 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:43:15 [info]: GET /api/auth/me
+2026-02-16 12:43:18 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:43:18 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:20 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:21 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:21 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:21 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:25 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:43:27 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:32 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:43:32 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:33 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:34 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:34 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:35 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:35 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:39 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:43:45 [info]: GET /api/auth/me
+2026-02-16 12:43:46 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:43:46 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:48 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:49 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:49 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:43:49 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:50 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:53 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:43:58 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:43:58 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:43:59 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:44:00 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:44:00 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:00 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:00 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:04 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:44:08 [info]: ✅ [Auth] Auth state loaded for user 698c68f75c1c5848ef067019. Keys present: 84
+2026-02-16 12:44:08 [info]: WhatsApp connection initiated for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:09 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:44:09 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:09 [info]: 💾 [Auth] Saving auth state for user 698c68f75c1c5848ef067019. Data size: 114435 bytes
+2026-02-16 12:44:09 [info]: Connection opened for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:09 [info]: ✅ [Auth] Auth state saved successfully for user 698c68f75c1c5848ef067019
+2026-02-16 12:44:16 [info]: GET /api/auth/me
+2026-02-16 12:44:18 [info]: Connection closed for user 698c68f75c1c5848ef067019, reconnect: true
+2026-02-16 12:44:24 [info]: SERVER SCRIPT STARTED
+2026-02-16 12:44:24 [info]: ✅ Socket.io initialized successfully
+2026-02-16 12:44:24 [info]: Attempting DB Connection...
+2026-02-16 12:44:26 [info]: 🔌 Mongoose connected to MongoDB
